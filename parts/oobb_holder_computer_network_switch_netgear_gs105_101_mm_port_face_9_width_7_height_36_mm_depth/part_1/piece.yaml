@@ -1,0 +1,20 @@
+parent: oobb_holder_computer_network_switch_netgear_gs105_101_mm_port_face_9_width_7_height_36_mm_depth
+index: 1
+role: base
+name: Base plate
+folder: part_1
+step: 1
+links:
+  a: https://oom.lt/a/3pnsgh_1
+  bip: https://oom.lt/bip/game_diesel_bid_era_1
+  md5: https://oom.lt/md5/5f27b0_1
+  oomp: https://oom.lt/oomp/oobb_holder_computer_network_switch_netgear_gs105_101_mm_port_face_9_width_7_height_36_mm_depth_1
+quantity: 1
+plate: 1
+filament: 1
+assembly: true
+usage: Print flat with all four hex pockets against the bed and the countersinks open
+  on top.
+png_sha256: 01e66a74aaaf781b36de41543cd1d79fd8fe8000d82bec496aa3b1a5fe783f17
+stl_sha256: db0da21950c60dc9b8dfd20549c93af513b1a54d0af04a10e2656143bedf9d97
+scad_sha256: 71670e3f1d9c31012eb28e15dee904f1038fdc5c7881de9ed881140ee8cd447b

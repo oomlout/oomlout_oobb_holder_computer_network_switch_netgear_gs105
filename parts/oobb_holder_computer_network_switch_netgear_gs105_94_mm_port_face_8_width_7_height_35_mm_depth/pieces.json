@@ -1,0 +1,68 @@
+[
+  {
+    "parent": "oobb_holder_computer_network_switch_netgear_gs105_94_mm_port_face_8_width_7_height_35_mm_depth",
+    "index": 1,
+    "role": "base",
+    "name": "Base plate",
+    "folder": "part_1",
+    "step": 1,
+    "links": {
+      "a": "https://oom.lt/a/8qsy5e_1",
+      "bip": "https://oom.lt/bip/theme_trick_edge_scissors_1",
+      "md5": "https://oom.lt/md5/e01d0d_1",
+      "oomp": "https://oom.lt/oomp/oobb_holder_computer_network_switch_netgear_gs105_94_mm_port_face_8_width_7_height_35_mm_depth_1"
+    },
+    "quantity": 1,
+    "plate": 1,
+    "filament": 1,
+    "assembly": true,
+    "usage": "Print flat with all four hex pockets against the bed and the countersinks open on top.",
+    "png_sha256": "85cb448b3a84605f43e0f6cd2e10590d8fe8db6f7dc748abec676f9026534bc5",
+    "stl_sha256": "23077e0f302c29e60f2e943e9a6aa09c05ed77a3268cd42ecdabe1c48f26bf09",
+    "scad_sha256": "9d4ea7f946940281e4ec393babe21421032b3bc431945d0636fb60f3c7444969"
+  },
+  {
+    "parent": "oobb_holder_computer_network_switch_netgear_gs105_94_mm_port_face_8_width_7_height_35_mm_depth",
+    "index": 2,
+    "role": "front",
+    "name": "Front strap",
+    "folder": "part_2",
+    "step": 3,
+    "links": {
+      "a": "https://oom.lt/a/8qsy5e_2",
+      "bip": "https://oom.lt/bip/theme_trick_edge_scissors_2",
+      "md5": "https://oom.lt/md5/e01d0d_2",
+      "oomp": "https://oom.lt/oomp/oobb_holder_computer_network_switch_netgear_gs105_94_mm_port_face_8_width_7_height_35_mm_depth_2"
+    },
+    "quantity": 1,
+    "plate": 1,
+    "filament": 1,
+    "assembly": true,
+    "usage": "Print flat with both feet up. Fit at Y = -22.5 mm on the port side.",
+    "png_sha256": "6bdd9a638e59e3f4aac26a73caa228ce77cd20185cd094747fd9e9c49c165114",
+    "stl_sha256": "d3e63cd4dadcf6e45bee626ae07ad7ab1d56f99e8f72237d737378b6d0369708",
+    "scad_sha256": "8f6f09cfecc000c4d72896d711e028cbfff42e23a54a1028a5f1985d59e40018"
+  },
+  {
+    "parent": "oobb_holder_computer_network_switch_netgear_gs105_94_mm_port_face_8_width_7_height_35_mm_depth",
+    "index": 3,
+    "role": "rear",
+    "name": "Rear strap",
+    "folder": "part_3",
+    "step": 3,
+    "links": {
+      "a": "https://oom.lt/a/8qsy5e_3",
+      "bip": "https://oom.lt/bip/theme_trick_edge_scissors_3",
+      "md5": "https://oom.lt/md5/e01d0d_3",
+      "oomp": "https://oom.lt/oomp/oobb_holder_computer_network_switch_netgear_gs105_94_mm_port_face_8_width_7_height_35_mm_depth_3"
+    },
+    "quantity": 1,
+    "plate": 1,
+    "filament": 1,
+    "assembly": true,
+    "usage": "Print feet up. Fit this identical strap at Y = +22.5 mm on the power side.",
+    "png_sha256": "b10e8fec3ca33d8a4de16375657c0b7c354375d335cc47b62e8f77f34cc63de9",
+    "stl_sha256": "d3e63cd4dadcf6e45bee626ae07ad7ab1d56f99e8f72237d737378b6d0369708",
+    "scad_sha256": "8f6f09cfecc000c4d72896d711e028cbfff42e23a54a1028a5f1985d59e40018"
+  }
+]

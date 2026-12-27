@@ -1,0 +1,104 @@
+project: NETGEAR GS105 switch holders
+source_paths_relative_to: repository root
+max_plates_per_file: 9
+total_plates: 2
+files:
+- file: working.3mf
+  sha256: d4ac1d40fbe9492c07817afb4b3590fc8a4d5ed8a91d201d6de292a1c2662c7a
+  plates:
+  - plate: 1
+    catalogue_plate: 1
+    part_id: oobb_holder_computer_network_switch_netgear_gs105_101_mm_port_face_9_width_7_height_36_mm_depth
+    name: NETGEAR GS105v5 switch holder
+    source_stls:
+    - parts/oobb_holder_computer_network_switch_netgear_gs105_101_mm_port_face_9_width_7_height_36_mm_depth/part_1/3dpr.stl
+    - parts/oobb_holder_computer_network_switch_netgear_gs105_101_mm_port_face_9_width_7_height_36_mm_depth/part_2/3dpr.stl
+    - parts/oobb_holder_computer_network_switch_netgear_gs105_101_mm_port_face_9_width_7_height_36_mm_depth/part_3/3dpr.stl
+    source_sha256:
+    - db0da21950c60dc9b8dfd20549c93af513b1a54d0af04a10e2656143bedf9d97
+    - 70e9a56dcf568042e843f1f3920fdc2fc375f56bee584266fe52af01172996de
+    - 70e9a56dcf568042e843f1f3920fdc2fc375f56bee584266fe52af01172996de
+    objects:
+    - name: Base plate
+      filament: 1
+    - name: Front strap
+      filament: 1
+    - name: Rear strap
+      filament: 1
+    printed_pieces: 3
+    notes: Use only for a 101 mm port face. Print the base pockets down and both straps
+      feet up.
+  - plate: 2
+    catalogue_plate: 2
+    part_id: oobb_holder_computer_network_switch_netgear_gs105_94_mm_port_face_8_width_7_height_35_mm_depth
+    name: GS105 legacy / 94 mm switch holder
+    source_stls:
+    - parts/oobb_holder_computer_network_switch_netgear_gs105_94_mm_port_face_8_width_7_height_35_mm_depth/part_1/3dpr.stl
+    - parts/oobb_holder_computer_network_switch_netgear_gs105_94_mm_port_face_8_width_7_height_35_mm_depth/part_2/3dpr.stl
+    - parts/oobb_holder_computer_network_switch_netgear_gs105_94_mm_port_face_8_width_7_height_35_mm_depth/part_3/3dpr.stl
+    source_sha256:
+    - 23077e0f302c29e60f2e943e9a6aa09c05ed77a3268cd42ecdabe1c48f26bf09
+    - d3e63cd4dadcf6e45bee626ae07ad7ab1d56f99e8f72237d737378b6d0369708
+    - d3e63cd4dadcf6e45bee626ae07ad7ab1d56f99e8f72237d737378b6d0369708
+    objects:
+    - name: Base plate
+      filament: 1
+    - name: Front strap
+      filament: 1
+    - name: Rear strap
+      filament: 1
+    printed_pieces: 3
+    notes: Use only for a 94 mm port face. Print the base pockets down and both straps
+      feet up.
+makerworld:
+  design_type: Original
+  model_name: NETGEAR GS105 switch holders
+  printer: Bambu Lab P1S
+  nozzle_diameter_mm: 0.4
+  filaments:
+  - slot: 1
+    material: PLA
+    preset: Bambu PLA Basic @BBL P1S 0.4 nozzle
+    colour: '#000000'
+  print_settings:
+    process: oobb_base_layer_p1s
+    build_plate: Textured PEI Plate
+    layer_height_mm: 0.2
+    wall_loops: 2
+    infill_density: 30%
+    infill_pattern: tri-hexagon
+    supports_enabled: true
+    support_type: tree(auto)
+  material: PLA
+  print_profiles:
+  - file: working.3mf
+    name: NETGEAR GS105 switch holders · 1–2
+    description: Catalogue plates 1–2. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+      infill.
+format: oobb-print-projects-v1
+scope: catalogue
+template: source_file/print_profiles/default.3mf
+template_sha256: 2dbe41cec9ed16e34dbe2c74a136f2b2d7bc7ec4a4ba0353d2cfd04c581c8d9e
+description: Choose one plate by the width of the port face. Plate 1 fits the 101
+  mm GS105v5 envelope. Plate 2 reproduces the original 94 mm opening design.
+slice_validation:
+- file: working.3mf
+  sha256: d4ac1d40fbe9492c07817afb4b3590fc8a4d5ed8a91d201d6de292a1c2662c7a
+  slicer: Bambu Studio 02.09.02.65
+  plates:
+  - plate: 1
+    objects: 3
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 3384581
+    warnings: ''
+    pause_after_mm: []
+  - plate: 2
+    objects: 3
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 3157586
+    warnings: ''
+    pause_after_mm: []

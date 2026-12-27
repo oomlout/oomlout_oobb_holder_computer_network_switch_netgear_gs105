@@ -1,0 +1,132 @@
+taxonomy:
+- oobb
+- holder
+- computer_network_switch
+- netgear_gs105
+- 101_mm_port_face
+- 9_width
+- 7_height
+- 36_mm_depth
+title: NETGEAR GS105v5 switch holder
+model: NETGEAR GS105v5
+device_mm:
+- 101
+- 94
+- 27
+port_count: 5
+width: 9
+height: 7
+depth: 36
+base_depth: 4.5
+strap_width: 14
+clear_width: 101.5
+clear_height: 27.75
+corner_radius: 5
+join_x: 60
+mount_y: 37.5
+screw_length: 25
+nut_depth: 2.5
+nut_radius: 3.462
+bore_radius: 1.8
+head_radius: 3
+bridge_layer: 0.3
+hardware:
+  screw:
+    name: M3 x 25 mm socket cap
+    quantity: 4
+    id: hardware_screw_socket_cap_hex_head_black_m3_diameter_25_mm_length
+    identity_source: https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_socket_cap_hex_head_black_m3_diameter_25_mm_length
+    file: source_file/hardware/screw.glb
+    sha256: fee76d23dc86991d8600e5802fb167788724f2b92cf784a8eeab99246ec5ecdf
+  nut:
+    name: M3 hex nut
+    quantity: 4
+    id: hardware_nut_m3
+    identity_source: https://github.com/oomlout/oomp_hardware_bolt_version_5/tree/main/parts/hardware_nut_m3
+    file: source_file/hardware/nut.glb
+    sha256: 7a40e6c0fa302c1c32f53b57d4e5a3c189cd1f3d0ac011b61827077558fcfdf9
+  switch:
+    name: NETGEAR GS105v5
+    quantity: 1
+    id: computer_network_switch_5_port_netgear_gs105
+    identity_source: https://www.downloads.netgear.com/files/GDC/GS105V5/GS105v5_GS108v4_IG_EN.pdf
+printed_pieces:
+- index: 1
+  role: base
+  quantity: 1
+  plate: 1
+  slot: 1
+  name: Base plate
+  source: part_1/3dpr
+  step: 1
+  y: 0
+  note: Print flat with all four hex pockets against the bed and the countersinks open on top.
+- index: 2
+  role: front
+  quantity: 1
+  plate: 1
+  slot: 1
+  name: Front strap
+  source: part_2/3dpr
+  step: 3
+  y: -22.5
+  note: Print flat with both feet up. Fit at Y = -22.5 mm on the port side.
+- index: 3
+  role: rear
+  quantity: 1
+  plate: 1
+  slot: 1
+  name: Rear strap
+  source: part_3/3dpr
+  step: 3
+  y: 22.5
+  note: Print feet up. Fit this identical strap at Y = +22.5 mm on the power side.
+steps:
+- title: Seat the four nuts
+  add:
+  - base
+  - nut
+  action: Press four M3 nuts into the underside pockets. Keep them seated. If mounting the plate, fit the support
+    screws now.
+- title: Centre the switch
+  add:
+  - switch
+  action: Set the unplugged switch between the four low stops. Face the five ports towards the front long edge.
+- title: Place both straps
+  add:
+  - front
+  - rear
+  action: Lower the two straps over the case. Line their feet up with the nut pockets. All four feet must rest
+    on the base without force.
+- title: Fit the four screws
+  add:
+  - screw
+  action: Start all four socket screws from above. Tighten evenly by hand. Check retention and plug access
+    before connecting cables.
+note: Use only for a 101 mm port face. Print the base pockets down and both straps feet up.
+archive: scad_output/base_8_width_7_height_35_0_mm_depth/3dpr.stl
+details:
+- GS105v5 case 101 x 94 x 27 mm. Check the 101 mm port face before printing.
+- Opening 101.5 mm wide by 27.75 mm high. Measure your unit including any feet.
+- Four corner stops limit sliding. Check both cable ends and all vents remain clear.
+- Select flush fixings to suit your support. The M3 screws only attach the straps.
+auxiliary_rows:
+- -45
+- -30
+- -15
+- 0
+- 15
+- 30
+- 45
+history: The new base adds four 2 mm stops. Its support pattern is wider than the archived design.
+small_rows:
+- -7.5
+- 7.5
+legacy: false
+stop_x: 41
+stop_width: 12
+stop_depth: 3.5
+stop_height: 2
+stop_gap: 95
+reference_mesh: source_file/hardware/gs105v5.stl
+reference_sha256: 086600e9820bcdfdc934499f1895dcca7f437f994915a2e99fbca67641776cf4

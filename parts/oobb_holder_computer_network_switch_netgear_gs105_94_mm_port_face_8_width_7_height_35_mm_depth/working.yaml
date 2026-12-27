@@ -1,0 +1,343 @@
+bip_39_2_word_array:
+- theme
+- trick
+bip_39_2_word_no_space: themetrick
+bip_39_2_word_space: theme trick
+bip_39_2_word_underscore: theme_trick
+bip_39_3_word_array:
+- theme
+- trick
+- edge
+bip_39_3_word_no_space: themetrickedge
+bip_39_3_word_space: theme trick edge
+bip_39_3_word_underscore: theme_trick_edge
+bip_39_4_word_array:
+- theme
+- trick
+- edge
+- scissors
+bip_39_4_word_no_space: themetrickedgescissors
+bip_39_4_word_space: theme trick edge scissors
+bip_39_4_word_underscore: theme_trick_edge_scissors
+bip_39_full_array:
+- theme
+- trick
+- edge
+- scissors
+- way
+- solution
+- all
+- right
+- plastic
+- rescue
+- vessel
+- spice
+bip_39_full_no_space: themetrickedgescissorswaysolutionallrightplasticrescuevesselspice
+bip_39_full_space: theme trick edge scissors way solution all right plastic rescue
+    vessel spice
+bip_39_full_underscore: theme_trick_edge_scissors_way_solution_all_right_plastic_rescue_vessel_spice
+directory: parts/oobb_holder_computer_network_switch_netgear_gs105_94_mm_port_face_8_width_7_height_35_mm_depth
+id: oobb_holder_computer_network_switch_netgear_gs105_94_mm_port_face_8_width_7_height_35_mm_depth
+id_no_class: oobb_holder_computer_network_switch_netgear_gs105_94_mm_port_face_8_width_7_height_35_mm_depth
+id_no_size: oobb_holder_computer_network_switch_netgear_gs105_94_mm_port_face_8_width_7_height_35_mm_depth
+id_no_type: oobb_holder_computer_network_switch_netgear_gs105_94_mm_port_face_8_width_7_height_35_mm_depth
+link_github: https://github.com/oomlout/oomlout_oobb_holder_computer_network_switch_netgear_gs105/tree/main/parts/oobb_holder_computer_network_switch_netgear_gs105_94_mm_port_face_8_width_7_height_35_mm_depth
+link_main: https://github.com/oomlout/oomlout_oobb_holder_computer_network_switch_netgear_gs105/tree/main/parts/oobb_holder_computer_network_switch_netgear_gs105_94_mm_port_face_8_width_7_height_35_mm_depth
+link_redirect: https://github.com/oomlout/oomlout_oobb_holder_computer_network_switch_netgear_gs105/tree/main/parts/oobb_holder_computer_network_switch_netgear_gs105_94_mm_port_face_8_width_7_height_35_mm_depth
+md5: e01d0d19608f819d819dcea616e7cc68
+md5_10: e01d0d1960
+md5_10_upper: E01D0D1960
+md5_5: e01d0
+md5_5_upper: E01D0
+md5_6: e01d0d
+md5_6_alpha: 8qsy5e
+md5_6_alpha_legacy: 8qsy5
+md5_6_alpha_upper: 8QSY5E
+md5_6_upper: E01D0D
+name: Oobb Holder Computer Network Switch Netgear Gs105 94 Mm Port Face 8 Width 7
+    Height 35 Mm Depth
+name_no_class: Oobb Holder Computer Network Switch Netgear Gs105 94 Mm Port Face 8
+    Width 7 Height 35 Mm Depth
+name_no_size: Oobb Holder Computer Network Switch Netgear Gs105 94 Mm Port Face 8
+    Width 7 Height 35 Mm Depth
+name_no_type: Oobb Holder Computer Network Switch Netgear Gs105 94 Mm Port Face 8
+    Width 7 Height 35 Mm Depth
+name_proper: GS105 legacy / 94 mm switch holder
+name_space: oobb holder computer network switch netgear gs105 94 mm port face 8 width
+    7 height 35 mm depth
+name_upper: OOBB HOLDER COMPUTER NETWORK SWITCH NETGEAR GS105 94 MM PORT FACE 8 WIDTH
+    7 HEIGHT 35 MM DEPTH
+oobb_details:
+    archive: scad_output/base_8_width_7_height_35_0_mm_depth/3dpr.stl
+    auxiliary_rows:
+    - -45
+    - -30
+    - -15
+    - 0
+    - 15
+    - 30
+    - 45
+    base_depth: 4.5
+    bore_radius: 1.8
+    bridge_layer: 0.3
+    clear_height: 27.75
+    clear_width: 94.25
+    corner_radius: 5
+    depth: 35
+    details:
+    - Original pattern only. Check for a 94 x 101 x 27 mm case. The 101 mm port face
+        needs the wider holder.
+    - Opening 94.25 mm wide by 27.75 mm high. Measure your unit including any feet.
+    - There are no end stops. Check the switch cannot slide out. Verify foot positions
+        on the actual unit.
+    - Select flush fixings to suit your support. The M3 screws only attach the straps.
+    device_mm:
+    - 94
+    - 101
+    - 27
+    foot_depth: 1.5
+    foot_radius: 5
+    foot_x: 35
+    foot_y:
+    - -34.5
+    - 30.5
+    hardware:
+        nut:
+            file: source_file/hardware/nut.glb
+            id: hardware_nut_m3
+            identity_source: https://github.com/oomlout/oomp_hardware_bolt_version_5/tree/main/parts/hardware_nut_m3
+            name: M3 hex nut
+            quantity: 4
+            sha256: 7a40e6c0fa302c1c32f53b57d4e5a3c189cd1f3d0ac011b61827077558fcfdf9
+        screw:
+            file: source_file/hardware/screw.glb
+            id: hardware_screw_socket_cap_hex_head_black_m3_diameter_25_mm_length
+            identity_source: https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_socket_cap_hex_head_black_m3_diameter_25_mm_length
+            name: M3 x 25 mm socket cap
+            quantity: 4
+            sha256: fee76d23dc86991d8600e5802fb167788724f2b92cf784a8eeab99246ec5ecdf
+        switch:
+            id: legacy_gs105_94_mm_port_face
+            identity_source: https://github.com/oomlout/oomlout_oobb_holder_computer_network_switch_netgear_gs105/blob/main/scad_output/base_8_width_7_height_35_0_mm_depth/3dpr.scad
+            name: Measured 94 mm case
+            quantity: 1
+            reference_code: 94 mm
+            reference_prefix: 'Legacy / '
+    head_radius: 3
+    height: 7
+    history: This reproduces the original three solids and their foot recesses. Measure
+        the case before using it.
+    join_x: 52.5
+    legacy: true
+    model: GS105 legacy / 94 mm
+    mount_y: 37.5
+    note: Use only for a 94 mm port face. Print the base pockets down and both straps
+        feet up.
+    nut_depth: 2.5
+    nut_radius: 3.462
+    oobb_type: switch_holder
+    port_count: 5
+    printed_pieces:
+    -   index: 1
+        name: Base plate
+        note: Print flat with all four hex pockets against the bed and the countersinks
+            open on top.
+        plate: 1
+        quantity: 1
+        role: base
+        slot: 1
+        source: part_1/3dpr
+        step: 1
+        y: 0
+    -   index: 2
+        name: Front strap
+        note: Print flat with both feet up. Fit at Y = -22.5 mm on the port side.
+        plate: 1
+        quantity: 1
+        role: front
+        slot: 1
+        source: part_2/3dpr
+        step: 3
+        y: -22.5
+    -   index: 3
+        name: Rear strap
+        note: Print feet up. Fit this identical strap at Y = +22.5 mm on the power
+            side.
+        plate: 1
+        quantity: 1
+        role: rear
+        slot: 1
+        source: part_3/3dpr
+        step: 3
+        y: 22.5
+    run_scad: true
+    run_solidcraft: false
+    screw_length: 25
+    small_rows:
+    - -7.5
+    - 7.5
+    steps:
+    -   action: Press four M3 nuts into the underside pockets. Keep them seated. If
+            mounting the plate, fit the support screws now.
+        add:
+        - base
+        - nut
+        title: Seat the four nuts
+    -   action: Check the port face measures 94 mm. Set the case on the plate with
+            any feet seated in the recesses. Check it sits flat.
+        add:
+        - switch
+        title: Centre the switch
+    -   action: Lower the two straps over the case. Line their feet up with the nut
+            pockets. All four feet must rest on the base without force.
+        add:
+        - front
+        - rear
+        title: Place both straps
+    -   action: Start all four socket screws from above. Tighten evenly by hand. Check
+            retention and plug access before connecting cables.
+        add:
+        - screw
+        title: Fit the four screws
+    strap_width: 14
+    taxonomy:
+    - oobb
+    - holder
+    - computer_network_switch
+    - netgear_gs105
+    - 94_mm_port_face
+    - 8_width
+    - 7_height
+    - 35_mm_depth
+    title: GS105 legacy / 94 mm switch holder
+    width: 8
+oomp_key: oomp_oobb_holder_computer_network_switch_netgear_gs105_94_mm_port_face_8_width_7_height_35_mm_depth
+project_name: oomlout_oobb_holder_computer_network_switch_netgear_gs105
+taxonomy_1: oobb
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: ''
+taxonomy_15: ''
+taxonomy_1_capital: Oobb
+taxonomy_1_first_letter: o
+taxonomy_1_first_letter_upper: O
+taxonomy_1_length_1: o
+taxonomy_1_length_2: oo
+taxonomy_1_length_3: oob
+taxonomy_1_length_4: oobb
+taxonomy_1_length_5: oobb
+taxonomy_1_upper: OOBB
+taxonomy_1_upper_length_1: O
+taxonomy_1_upper_length_2: OO
+taxonomy_1_upper_length_3: OOB
+taxonomy_1_upper_length_4: OOBB
+taxonomy_1_upper_length_5: OOBB
+taxonomy_2: holder
+taxonomy_2_capital: Holder
+taxonomy_2_first_letter: h
+taxonomy_2_first_letter_upper: H
+taxonomy_2_length_1: h
+taxonomy_2_length_2: ho
+taxonomy_2_length_3: hol
+taxonomy_2_length_4: hold
+taxonomy_2_length_5: holde
+taxonomy_2_upper: HOLDER
+taxonomy_2_upper_length_1: H
+taxonomy_2_upper_length_2: HO
+taxonomy_2_upper_length_3: HOL
+taxonomy_2_upper_length_4: HOLD
+taxonomy_2_upper_length_5: HOLDE
+taxonomy_3: computer_network_switch
+taxonomy_3_capital: Computer Network Switch
+taxonomy_3_first_letter: c
+taxonomy_3_first_letter_upper: C
+taxonomy_3_length_1: c
+taxonomy_3_length_2: co
+taxonomy_3_length_3: com
+taxonomy_3_length_4: comp
+taxonomy_3_length_5: compu
+taxonomy_3_upper: COMPUTER_NETWORK_SWITCH
+taxonomy_3_upper_length_1: C
+taxonomy_3_upper_length_2: CO
+taxonomy_3_upper_length_3: COM
+taxonomy_3_upper_length_4: COMP
+taxonomy_3_upper_length_5: COMPU
+taxonomy_4: netgear_gs105
+taxonomy_4_capital: Netgear Gs105
+taxonomy_4_first_letter: n
+taxonomy_4_first_letter_upper: N
+taxonomy_4_length_1: n
+taxonomy_4_length_2: ne
+taxonomy_4_length_3: net
+taxonomy_4_length_4: netg
+taxonomy_4_length_5: netge
+taxonomy_4_upper: NETGEAR_GS105
+taxonomy_4_upper_length_1: N
+taxonomy_4_upper_length_2: NE
+taxonomy_4_upper_length_3: NET
+taxonomy_4_upper_length_4: NETG
+taxonomy_4_upper_length_5: NETGE
+taxonomy_5: 94_mm_port_face
+taxonomy_5_capital: 94 mm Port Face
+taxonomy_5_first_letter: '9'
+taxonomy_5_first_letter_upper: '9'
+taxonomy_5_length_1: '9'
+taxonomy_5_length_2: '94'
+taxonomy_5_length_3: '94_'
+taxonomy_5_length_4: 94_m
+taxonomy_5_length_5: 94_mm
+taxonomy_5_upper: 94_MM_PORT_FACE
+taxonomy_5_upper_length_1: '9'
+taxonomy_5_upper_length_2: '94'
+taxonomy_5_upper_length_3: '94_'
+taxonomy_5_upper_length_4: 94_M
+taxonomy_5_upper_length_5: 94_MM
+taxonomy_6: 8_width
+taxonomy_6_capital: 8 Width
+taxonomy_6_first_letter: '8'
+taxonomy_6_first_letter_upper: '8'
+taxonomy_6_length_1: '8'
+taxonomy_6_length_2: '8_'
+taxonomy_6_length_3: 8_w
+taxonomy_6_length_4: 8_wi
+taxonomy_6_length_5: 8_wid
+taxonomy_6_upper: 8_WIDTH
+taxonomy_6_upper_length_1: '8'
+taxonomy_6_upper_length_2: '8_'
+taxonomy_6_upper_length_3: 8_W
+taxonomy_6_upper_length_4: 8_WI
+taxonomy_6_upper_length_5: 8_WID
+taxonomy_7: 7_height
+taxonomy_7_capital: 7 Height
+taxonomy_7_first_letter: '7'
+taxonomy_7_first_letter_upper: '7'
+taxonomy_7_length_1: '7'
+taxonomy_7_length_2: '7_'
+taxonomy_7_length_3: 7_h
+taxonomy_7_length_4: 7_he
+taxonomy_7_length_5: 7_hei
+taxonomy_7_upper: 7_HEIGHT
+taxonomy_7_upper_length_1: '7'
+taxonomy_7_upper_length_2: '7_'
+taxonomy_7_upper_length_3: 7_H
+taxonomy_7_upper_length_4: 7_HE
+taxonomy_7_upper_length_5: 7_HEI
+taxonomy_8: 35_mm_depth
+taxonomy_8_capital: 35 mm Depth
+taxonomy_8_first_letter: '3'
+taxonomy_8_first_letter_upper: '3'
+taxonomy_8_length_1: '3'
+taxonomy_8_length_2: '35'
+taxonomy_8_length_3: '35_'
+taxonomy_8_length_4: 35_m
+taxonomy_8_length_5: 35_mm
+taxonomy_8_upper: 35_MM_DEPTH
+taxonomy_8_upper_length_1: '3'
+taxonomy_8_upper_length_2: '35'
+taxonomy_8_upper_length_3: '35_'
+taxonomy_8_upper_length_4: 35_M
+taxonomy_8_upper_length_5: 35_MM
+taxonomy_9: ''
+url_chat: ''

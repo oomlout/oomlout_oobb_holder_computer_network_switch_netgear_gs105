@@ -1,0 +1,15 @@
+# Auto detect text files and perform LF normalization
+* text=auto
+
+/source_file/**/*.glb binary
+/parts/**/*.stl binary
+/parts/**/*.png binary
+/parts/**/*.pdf binary
+*.3mf binary
+/parts/**/*.html text eol=lf
+/parts/**/*.csv text eol=lf
+/parts/oobb*/**/*.scad text eol=lf
+/config/**/*.yaml text eol=lf
+
+/source_file/**/*.stl binary
+/navigation_oobb/oobb*/**/*.stl binary

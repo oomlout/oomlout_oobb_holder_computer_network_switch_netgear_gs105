@@ -1,0 +1,8 @@
+-r components/print_profiles/requirements.txt
+Jinja2
+manifold3d
+rtree
+reportlab
+PyMuPDF
+svglib
+playwright

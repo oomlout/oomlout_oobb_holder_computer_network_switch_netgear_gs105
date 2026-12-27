@@ -1,0 +1,19 @@
+parent: oobb_holder_computer_network_switch_netgear_gs105_94_mm_port_face_8_width_7_height_35_mm_depth
+index: 3
+role: rear
+name: Rear strap
+folder: part_3
+step: 3
+links:
+  a: https://oom.lt/a/8qsy5e_3
+  bip: https://oom.lt/bip/theme_trick_edge_scissors_3
+  md5: https://oom.lt/md5/e01d0d_3
+  oomp: https://oom.lt/oomp/oobb_holder_computer_network_switch_netgear_gs105_94_mm_port_face_8_width_7_height_35_mm_depth_3
+quantity: 1
+plate: 1
+filament: 1
+assembly: true
+usage: Print feet up. Fit this identical strap at Y = +22.5 mm on the power side.
+png_sha256: b10e8fec3ca33d8a4de16375657c0b7c354375d335cc47b62e8f77f34cc63de9
+stl_sha256: d3e63cd4dadcf6e45bee626ae07ad7ab1d56f99e8f72237d737378b6d0369708
+scad_sha256: 8f6f09cfecc000c4d72896d711e028cbfff42e23a54a1028a5f1985d59e40018
