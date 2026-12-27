@@ -1,6 +1,10 @@
 # NETGEAR GS105v5 switch holder
 
 <!-- workshop:start -->
+[Offline assembly guide (HTML)](assembly/assembly_instructions.html) · [Full assembly guide (PDF)](assembly/assembly_instructions.pdf) · [Print project](working.3mf) · [Print layout](3dpr.stl)
+
+**Before you print** — Measure the case front and height including any feet. Check the release tabs on the plugs nearest the corners.
+
 [Recreate this exact design](README_AI.md) · [Project overview](../../readme.md)
 <!-- workshop:end -->
 

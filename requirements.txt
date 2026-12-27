@@ -6,3 +6,4 @@ reportlab
 PyMuPDF
 svglib
 playwright
+-r showcase/requirements.txt

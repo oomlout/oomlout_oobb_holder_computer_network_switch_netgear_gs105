@@ -47,13 +47,17 @@ for name in files:
 
 To rebuild from the editable definition, run `python action_make_all.py --filter oobb_holder_computer_network_switch_netgear_gs105_101_mm_port_face_9_width_7_height_36_mm_depth` from the repository root. This updates published files and can also refresh shared indexes.
 
-**Check the result** — Check the strap gap and screw length against the selected case. Keep the GS105v5 and earlier switch footprints separate.
+**Check the result** — Check the strap gap and screw length against the selected case. Keep the GS105v5 and earlier switch footprints separate. Measure the case front and height including any feet. Check the release tabs on the plugs nearest the corners.
 
 [Layout SCAD](parts/oobb_holder_computer_network_switch_netgear_gs105_101_mm_port_face_9_width_7_height_36_mm_depth/3dpr.scad) · [Layout STL](parts/oobb_holder_computer_network_switch_netgear_gs105_101_mm_port_face_9_width_7_height_36_mm_depth/3dpr.stl) · [Printer project](parts/oobb_holder_computer_network_switch_netgear_gs105_101_mm_port_face_9_width_7_height_36_mm_depth/working.3mf) · [Plate assignments](parts/oobb_holder_computer_network_switch_netgear_gs105_101_mm_port_face_9_width_7_height_36_mm_depth/plates.yaml) · [Assembly PDF](parts/oobb_holder_computer_network_switch_netgear_gs105_101_mm_port_face_9_width_7_height_36_mm_depth/assembly/assembly_instructions.pdf) · [First of 3 indexed pieces](parts/oobb_holder_computer_network_switch_netgear_gs105_101_mm_port_face_9_width_7_height_36_mm_depth/part_1/)
 
 ## Rebuild the documentation
 
-Edit the full-ID YAML in `config/part_details/` and preserve its taxonomy. Each design has its own `parts/<full-id>/README_AI.md`. Run `python working_showcase.py` to refresh the workshop sections and `python working_showcase.py --check` to detect drift. Run `python working_showcase.py --render` to rebuild the [Blender scene](showcase/workshop.blend).
+Edit the full-ID YAML in `config/part_details/` and preserve its taxonomy.
+
+Edit [working_ai.yaml](working_ai.yaml) for descriptions, links and individual design notes. The [templates](showcase/templates/) control the layout. Install the documentation dependencies with `python -m pip install -r showcase/requirements.txt`.
+
+Each design has its own `parts/<full-id>/README_AI.md`. Run `python working_showcase.py` to refresh the workshop sections and `python working_showcase.py --check` to detect drift. Run `python working_showcase.py --render` to rebuild the [Blender scene](showcase/workshop.blend).
 <!-- workshop:end -->
 
 The [101 mm port face](config/part_details/oobb_holder_computer_network_switch_netgear_gs105_101_mm_port_face_9_width_7_height_36_mm_depth/working.yaml) and [94 mm port face](config/part_details/oobb_holder_computer_network_switch_netgear_gs105_94_mm_port_face_8_width_7_height_35_mm_depth/working.yaml) definitions share one switch-holder recipe. The model data, cutouts and fit checks are separate. Keep each folder name aligned with its taxonomy. The two identical straps have separate part numbers and files so each can be found by assembly position.

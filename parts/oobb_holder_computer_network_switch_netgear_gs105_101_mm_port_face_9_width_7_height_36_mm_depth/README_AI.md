@@ -47,7 +47,7 @@ for name in files:
 
 To rebuild from the editable definition, run `python action_make_all.py --filter oobb_holder_computer_network_switch_netgear_gs105_101_mm_port_face_9_width_7_height_36_mm_depth` from the repository root. This updates published files and can also refresh shared indexes.
 
-**Check the result** — Check the strap gap and screw length against the selected case. Keep the GS105v5 and earlier switch footprints separate.
+**Check the result** — Check the strap gap and screw length against the selected case. Keep the GS105v5 and earlier switch footprints separate. Measure the case front and height including any feet. Check the release tabs on the plugs nearest the corners.
 
 [Layout SCAD](3dpr.scad) · [Layout STL](3dpr.stl) · [Printer project](working.3mf) · [Plate assignments](plates.yaml) · [Assembly PDF](assembly/assembly_instructions.pdf) · [First of 3 indexed pieces](part_1/)
 <!-- workshop:end -->
