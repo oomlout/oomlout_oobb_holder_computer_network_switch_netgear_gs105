@@ -1,7 +1,7 @@
 # NETGEAR GS105v5 switch holder
 
 <!-- workshop:start -->
-[Offline assembly guide (HTML)](assembly/assembly_instructions.html) · [Full assembly guide (PDF)](assembly/assembly_instructions.pdf) · [Print project](working.3mf) · [Print layout](3dpr.stl)
+[Open assembly guide](https://oomlout.github.io/oomlout_oobb_holder_computer_network_switch_netgear_gs105/parts/oobb_holder_computer_network_switch_netgear_gs105_101_mm_port_face_9_width_7_height_36_mm_depth/assembly/assembly_instructions.html) · [Full assembly guide (PDF)](assembly/assembly_instructions.pdf) · [Print project](working.3mf) · [Print layout](3dpr.stl)
 
 **Before you print** — Measure the case front and height including any feet. Check the release tabs on the plugs nearest the corners.
 

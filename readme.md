@@ -3,7 +3,7 @@
 <!-- workshop:start -->
 Choose a NETGEAR GS105 holder by the width of the port face. The two case shapes use different strap positions.
 
-[Example design](parts/oobb_holder_computer_network_switch_netgear_gs105_101_mm_port_face_9_width_7_height_36_mm_depth/) · [Print project](parts/oobb_holder_computer_network_switch_netgear_gs105_101_mm_port_face_9_width_7_height_36_mm_depth/working.3mf) · [Print layout](parts/oobb_holder_computer_network_switch_netgear_gs105_101_mm_port_face_9_width_7_height_36_mm_depth/3dpr.stl) · [Offline guide](parts/oobb_holder_computer_network_switch_netgear_gs105_101_mm_port_face_9_width_7_height_36_mm_depth/assembly/assembly_instructions.html) · [Assembly PDF](parts/oobb_holder_computer_network_switch_netgear_gs105_101_mm_port_face_9_width_7_height_36_mm_depth/assembly/assembly_instructions.pdf) · [Browse sizes](navigation_oobb/)
+[Example design](parts/oobb_holder_computer_network_switch_netgear_gs105_101_mm_port_face_9_width_7_height_36_mm_depth/) · [Print project](parts/oobb_holder_computer_network_switch_netgear_gs105_101_mm_port_face_9_width_7_height_36_mm_depth/working.3mf) · [Print layout](parts/oobb_holder_computer_network_switch_netgear_gs105_101_mm_port_face_9_width_7_height_36_mm_depth/3dpr.stl) · [Open assembly guide](https://oomlout.github.io/oomlout_oobb_holder_computer_network_switch_netgear_gs105/parts/oobb_holder_computer_network_switch_netgear_gs105_101_mm_port_face_9_width_7_height_36_mm_depth/assembly/assembly_instructions.html) · [Assembly PDF](parts/oobb_holder_computer_network_switch_netgear_gs105_101_mm_port_face_9_width_7_height_36_mm_depth/assembly/assembly_instructions.pdf) · [Browse sizes](navigation_oobb/)
 
 [![a mounted GS105v5 switch](showcase/in-use.jpg)](showcase/workshop.blend)
 

@@ -1,6 +1,7 @@
 # Edit descriptions and links here. Dimensions belong in the design records.
 # Project paths start at the root. Part and AI links start at parts/<full-id>/.
 project:
+  guide_site: https://oomlout.github.io/oomlout_oobb_holder_computer_network_switch_netgear_gs105/
   title: NETGEAR GS105 switch holders
   featured: oobb_holder_computer_network_switch_netgear_gs105_101_mm_port_face_9_width_7_height_36_mm_depth
   purpose: Choose a NETGEAR GS105 holder by the width of the port face. The two case shapes use different strap
