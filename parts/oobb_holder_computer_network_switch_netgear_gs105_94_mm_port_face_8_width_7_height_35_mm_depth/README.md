@@ -1,5 +1,9 @@
 # GS105 legacy / 94 mm switch holder
 
+<!-- workshop:start -->
+[Recreate this exact design](README_AI.md) · [Project overview](../../readme.md)
+<!-- workshop:end -->
+
 [Project](../../readme.md) · [Assembly PDF](assembly/assembly_instructions.pdf) · [Save offline viewer](https://github.com/oomlout/oomlout_oobb_holder_computer_network_switch_netgear_gs105/raw/main/parts/oobb_holder_computer_network_switch_netgear_gs105_94_mm_port_face_8_width_7_height_35_mm_depth/assembly/assembly_instructions.html) · [Inventory](assembly/parts.csv)
 
 This holder uses a 119 × 104 mm base and two interchangeable straps. The four support screws are spaced 105 × 75 mm apart. This reproduces the original three solids and their foot recesses. Measure the case before using it.

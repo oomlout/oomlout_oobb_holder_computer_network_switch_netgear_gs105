@@ -1,0 +1,57 @@
+{
+  "home": "readme.md",
+  "id": "oobb_holder_computer_network_switch_netgear_gs105_101_mm_port_face_9_width_7_height_36_mm_depth",
+  "example": "a mounted GS105v5 switch",
+  "purpose": "Choose a NETGEAR GS105 holder by the width of the port face. The two case shapes use different strap positions.",
+  "caption": "Three patch cables show the plug approach on the 101 mm GS105v5. The two straps leave the connector row exposed.",
+  "check": "Measure the case front and height including any feet. Check the release tabs on the plugs nearest the corners.",
+  "verify": "Check the strap gap and screw length against the selected case. Keep the GS105v5 and earlier switch footprints separate.",
+  "edit": "Edit the full-ID YAML in `config/part_details/` and preserve its taxonomy.",
+  "source": "To rebuild from the editable definition, run `python action_make_all.py --filter {id}` from the repository root. This updates published files and can also refresh shared indexes.",
+  "photo": "",
+  "photo_path": null,
+  "links": [
+    [
+      "parts/oobb_holder_computer_network_switch_netgear_gs105_101_mm_port_face_9_width_7_height_36_mm_depth/",
+      "Example design"
+    ],
+    [
+      "parts/oobb_holder_computer_network_switch_netgear_gs105_101_mm_port_face_9_width_7_height_36_mm_depth/working.3mf",
+      "Print project"
+    ],
+    [
+      "parts/oobb_holder_computer_network_switch_netgear_gs105_101_mm_port_face_9_width_7_height_36_mm_depth/3dpr.stl",
+      "Print layout"
+    ],
+    [
+      "parts/oobb_holder_computer_network_switch_netgear_gs105_101_mm_port_face_9_width_7_height_36_mm_depth/assembly/assembly_instructions.html",
+      "Offline guide"
+    ],
+    [
+      "parts/oobb_holder_computer_network_switch_netgear_gs105_101_mm_port_face_9_width_7_height_36_mm_depth/assembly/assembly_instructions.pdf",
+      "Assembly PDF"
+    ],
+    [
+      "navigation_oobb/",
+      "Browse sizes"
+    ]
+  ],
+  "mode": "design",
+  "image": "showcase/in-use.jpg",
+  "scene": "showcase/workshop.blend",
+  "render": [
+    "blender",
+    "-b",
+    "--factory-startup",
+    "--disable-autoexec",
+    "--python-exit-code",
+    "1",
+    "-t",
+    "8",
+    "-P",
+    "showcase/studio.py"
+  ],
+  "credit": "[OOBB system](https://github.com/oomlout/oomlout_oobb_version_5) · [Hardware references](parts/oobb_holder_computer_network_switch_netgear_gs105_101_mm_port_face_9_width_7_height_36_mm_depth/working.yaml) · AI-generated CAD illustration. Check physical fit before use.",
+  "extra": [],
+  "exclude": []
+}

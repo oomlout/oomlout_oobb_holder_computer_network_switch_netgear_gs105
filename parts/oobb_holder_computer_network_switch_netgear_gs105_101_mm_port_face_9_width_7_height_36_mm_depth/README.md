@@ -1,5 +1,9 @@
 # NETGEAR GS105v5 switch holder
 
+<!-- workshop:start -->
+[Recreate this exact design](README_AI.md) · [Project overview](../../readme.md)
+<!-- workshop:end -->
+
 [Project](../../readme.md) · [Assembly PDF](assembly/assembly_instructions.pdf) · [Save offline viewer](https://github.com/oomlout/oomlout_oobb_holder_computer_network_switch_netgear_gs105/raw/main/parts/oobb_holder_computer_network_switch_netgear_gs105_101_mm_port_face_9_width_7_height_36_mm_depth/assembly/assembly_instructions.html) · [Inventory](assembly/parts.csv)
 
 This holder uses a 134 × 104 mm base and two interchangeable straps. The four support screws are spaced 120 × 75 mm apart. The new base adds four 2 mm stops. Its support pattern is wider than the archived design.

@@ -1,5 +1,19 @@
 # NETGEAR GS105 switch holders
 
+<!-- workshop:start -->
+Choose a NETGEAR GS105 holder by the width of the port face. The two case shapes use different strap positions.
+
+[Example design](parts/oobb_holder_computer_network_switch_netgear_gs105_101_mm_port_face_9_width_7_height_36_mm_depth/) · [Print project](parts/oobb_holder_computer_network_switch_netgear_gs105_101_mm_port_face_9_width_7_height_36_mm_depth/working.3mf) · [Print layout](parts/oobb_holder_computer_network_switch_netgear_gs105_101_mm_port_face_9_width_7_height_36_mm_depth/3dpr.stl) · [Offline guide](parts/oobb_holder_computer_network_switch_netgear_gs105_101_mm_port_face_9_width_7_height_36_mm_depth/assembly/assembly_instructions.html) · [Assembly PDF](parts/oobb_holder_computer_network_switch_netgear_gs105_101_mm_port_face_9_width_7_height_36_mm_depth/assembly/assembly_instructions.pdf) · [Browse sizes](navigation_oobb/)
+
+[![a mounted GS105v5 switch](showcase/in-use.jpg)](showcase/workshop.blend)
+
+*Three patch cables show the plug approach on the 101 mm GS105v5. The two straps leave the connector row exposed.* [Open the Blender scene](showcase/workshop.blend) · [Rebuild this example](README_AI.md)
+
+**Before you print** — Measure the case front and height including any feet. Check the release tabs on the plugs nearest the corners.
+
+[OOBB system](https://github.com/oomlout/oomlout_oobb_version_5) · [Hardware references](parts/oobb_holder_computer_network_switch_netgear_gs105_101_mm_port_face_9_width_7_height_36_mm_depth/working.yaml) · AI-generated CAD illustration. Check physical fit before use.
+<!-- workshop:end -->
+
 **Measure the edge with the five Ethernet ports before printing.** The [GS105v5 installation guide](https://www.downloads.netgear.com/files/GDC/GS105V5/GS105v5_GS108v4_IG_EN.pdf) lists a 101 × 94 × 27 mm case. The [original CAD](scad_output/base_8_width_7_height_35_0_mm_depth/3dpr.scad) places the 94 mm side across the opening. The two holders use different bases, straps and mounting templates.
 
 | Port face | Plate | Base | Opening, width × height |
